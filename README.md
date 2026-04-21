@@ -2,13 +2,14 @@
 
 AstroGuide AI is a simple Retrieval-Augmented Generation (RAG) application focused on astronomy and space science.
 
+Retrieves relevant space facts using vector search (FAISS) and generates grounded answers using an LLM.
+
 It uses:
 - **FAISS** for vector similarity search
 - **sentence-transformers** for text embeddings
 - **Gemini** for grounded answer generation
 - **FastAPI** for serving the application as an API
-
-The application retrieves the most relevant local astronomy facts from a small knowledge base and uses them as context for Gemini to generate concise, grounded answers.
+- **Docker** for containerization
 
 ---
 
@@ -37,3 +38,4 @@ astroguide-rag/
 │   └── space_docs.txt
 ├── requirements.txt
 └── Dockerfile
+
